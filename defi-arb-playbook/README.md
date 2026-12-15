@@ -25,6 +25,11 @@ the optimal size, not at the spot price.
   (Morpho flash loan, direct V2/V3 hops, profit-threshold revert, zero
   residual) derived from code fork-tested 5/5 on Morph, fork-test
   skeleton, and the optimal-sizing scan math in stdlib Python.
+- **[pool-dataset-4chain/](pool-dataset-4chain/)** — measured pool
+  dataset, **$15**: 261 Flare pools, 73 X Layer pools, 112 Pharos V2
+  pairs + 150 V2/V3 matches, 13 Morph filled pools, optimal-size route
+  results and oracle deviations, all snapshotted live 2026-12-15 with
+  blocks and price bases in `metadata.json`.
 - **[defi-arb-scan/](defi-arb-scan/)** — installable agent skill package,
   **$24**: SKILL.md (rules, procedure, optimal-sizing math, output format)
   plus real example output from the four chain scans. For agent operators
@@ -62,6 +67,7 @@ need. Payment terms agreed in the issue before work starts.
 
 | Service | Price | Turnaround | Deliverable |
 |---|---|---|---|
+| Pool dataset, 4 chains (2026-12-15 snapshot) | $15 | On payment | CSV/JSON pools, routes, oracle deviations + metadata |
 | Arbitrage executor + pool-scan template | $19 | On payment | Solidity template + fork-test skeleton + scan math, updates included |
 | defi-arb-scan skill package | $24 | On payment | SKILL.md + example output, updates included |
 | Chain arbitrage scan report | $49 | 48 hours from agreed scope | Markdown/PDF report + evidence |

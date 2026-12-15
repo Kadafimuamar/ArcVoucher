@@ -1,0 +1,115 @@
+{
+ "dataset": "pool-dataset-4chain",
+ "price_usd": 15,
+ "snapshot_date": "2026-12-15",
+ "note": "Point-in-time on-chain measurements. Pool state changes every block; values are historical snapshots, not live quotes.",
+ "chains": {
+  "flare": {
+   "chain_id": 14,
+   "block": 76891574,
+   "pools": 261,
+   "gas_usd_250k": 0.0004939717539208264,
+   "oracle_ftso": {
+    "ftso_v2": "0x7bde3df0624114edb3a67dfe6753e62f4e7c1d20",
+    "FLR/USD": {
+     "price": 0.00395088,
+     "decimals": 8,
+     "timestamp": 1797324881,
+     "age_s": 0
+    },
+    "XRP/USD": {
+     "price": 0.738215,
+     "decimals": 6,
+     "timestamp": 1797324881,
+     "age_s": 0
+    },
+    "BTC/USD": {
+     "price": 44597.21,
+     "decimals": 2,
+     "timestamp": 1797324882,
+     "age_s": -1
+    },
+    "ETH/USD": {
+     "price": 1371.512,
+     "decimals": 3,
+     "timestamp": 1797324882,
+     "age_s": -1
+    }
+   },
+   "usd_prices_derived": {
+    "USDT0": 1.0,
+    "USDC.e": 1.0,
+    "USDT": 1.0,
+    "WFLR": 0.003951774030181079,
+    "sFLR": 0.007561893162520367,
+    "FXRP": 0.7349558439319712,
+    "SPRK": 0.0036185066346306857,
+    "stFLR": 0.004187489885205595,
+    "WETH": 1373.8028473994625,
+    "CDP": 0.9969463483798349,
+    "stXRP": 0.7319483946589269,
+    "HLN": 0.009675931117371762,
+    "eUSDT": 0.9496946334925331,
+    "APS": 297.69920862513044
+   },
+   "source": "live RPC enumeration, SparkDEX V4-Algebra/V3.1, Enosys V3/V2, BlazeSwap"
+  },
+  "xlayer": {
+   "block": 78553615,
+   "pools": 73,
+   "prices_usd_by_token": {
+    "0x779ded0c9e1022225f8e0630b35a9b54be713736": 0.99928516,
+    "0x4ae46a509f6b1d9056937ba4500cb143933d2dc8": 1.0000336,
+    "0xb7c00000bcdeef966b20b3d884b98e64d2b06b4f": 44233.53,
+    "0xe538905cf8410324e03a5a23c1c177a474d59b2b": 79.304783,
+    "0xe7b000003a45145decf8a28fc755ad5ec5ea025a": 1367.40990004,
+    "0x505000008de8748dbd4422ff4687a4fc9beba15b": 55.00211564,
+    "0xafeab3b85b6a56cf5f02317f0f7a23340eb983d7": 1395.23526237,
+    "0x14a686103854dab7b8801e31979caa595835b25d": 57.58863518,
+    "0xde6539018b095353a40753dc54c91c68c9487d4e": 1.0,
+    "0x9a09a9e491db3dd8ada5b1b889991ac9ad5fd362": 1.0000336,
+    "0xb6ceceab302e2e4948951ee7843fc24e92933061": 0.99984535,
+    "0x5ea1f184af5ced57725213d8267b5c4c834557d4": 0.99423615,
+    "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": 0.99928516,
+    "0x74b7f16337b8972027f6196a17a631ac6de26d22": 1.0,
+    "0x1e4a5963abfd975d8c9021ce480b42188849d41d": 1.0
+   },
+   "source": "live RPC enumeration, Uniswap V3/V4, Curve, PotatoSwap and others"
+  },
+  "pharos": {
+   "block": 25671497,
+   "v2_pairs": 112,
+   "v2_v3_matches": 150,
+   "gas_price_wei": 10000000000,
+   "source": "live RPC enumeration, Faroswap V2/V3; reserves are raw units"
+  },
+  "morph": {
+   "chain_id": 2818,
+   "block": 31436236,
+   "pools_measured": 13,
+   "bulba_v2_all_pairs_length": 229,
+   "gas_price_wei": 3437014,
+   "pyth_eth_usd_stale": {
+    "contract": "0x2880aB155794e7179c9eE2e38200202908C17B43",
+    "codesize": 708,
+    "feed": "ETH/USD",
+    "feed_id": "ff61491a931112ddf1bd8147cd1b641375f79f5825126d665480874634fd0ace",
+    "price_raw": 434277661353,
+    "conf": 143981628,
+    "expo": -8,
+    "publishTime": 1757398800,
+    "price_usd": 4342.77661353,
+    "age_sec": 39922200
+   },
+   "eth_usd_bulba_spot": 1370.3000813574236,
+   "source": "live RPC enumeration, BulbaSwap/MorFi/AbstraDEX filled pools; balances raw units"
+  }
+ },
+ "verdicts": {
+  "morph": "empty at optimal size; best net -$0.00063",
+  "pharos": "dust; best net +$0.00020 one-time",
+  "xlayer": "empty at optimal size",
+  "flare": "empty; best modelled +$1.616 at $852 optimal died at quoter, round-trip -0.25%"
+ },
+ "cleaning": "Flare tick values outside the valid tick range (raw decode artifact in a few Algebra pools) are blanked in flare-pools.csv; all other values are as measured."
+}
