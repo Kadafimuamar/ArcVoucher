@@ -15,6 +15,9 @@ the optimal size, not at the spot price.
   (Angeris–Chitra–Evans), the Uniswap v3 whitepaper, Morpho docs, and
   Flashbots searcher code.
 - **[ARTICLE-four-chains-zero-arbitrage.md](ARTICLE-four-chains-zero-arbitrage.md)** — free article: *Four Chains, Zero Executable Arbitrage*, the full measured results behind the summary below (Morph, Pharos, X Layer, Flare, 2026-12-15).
+- **[SAMPLE-optimal-sizing.md](SAMPLE-optimal-sizing.md)** — free one-page
+  work sample: the optimal-sizing method plus the measured four-chain
+  results table (Morph, Pharos, X Layer, Flare, 2026-12-15).
 - **[samples/](samples/)** — excerpts from real chain scans run with this
   method (Flare, X Layer; Morph and Pharos also scanned).
 
@@ -47,6 +50,16 @@ guaranteed; anyone selling guaranteed arbitrage profit is lying.
 
 To order, open an issue in this repo with the chain/contract and what you
 need. Payment terms agreed in the issue before work starts.
+
+| Service | Price | Turnaround | Deliverable |
+|---|---|---|---|
+| Chain arbitrage scan report | $49 | 48 hours from agreed scope | Markdown/PDF report + evidence |
+| Solidity red-flag review | $79 | 72 hours from agreed scope | Markdown/PDF report + fork-test evidence where possible |
+
+Turnaround is honest working time for one chain or one small system;
+larger scopes are quoted in the issue before any payment. No profit,
+yield, or safety outcome is guaranteed — you are buying measurements
+and a verdict you can check, including when the verdict is "empty".
 
 ## License
 
