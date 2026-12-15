@@ -18,6 +18,11 @@ the optimal size, not at the spot price.
 - **[SAMPLE-optimal-sizing.md](SAMPLE-optimal-sizing.md)** — free one-page
   work sample: the optimal-sizing method plus the measured four-chain
   results table (Morph, Pharos, X Layer, Flare, 2026-12-15).
+- **[TUTORIAL-rootstock-price-impact.md](TUTORIAL-rootstock-price-impact.md)**
+  — free tutorial: *Price Impact on Rootstock AMMs: Why a 2% Gap Can Still
+  Lose Money*, with runnable companion code
+  **[amm_sizing.py](amm_sizing.py)** (stdlib Python; optimal input 347.59,
+  profit 2.4056 on a 2% gap, loss at 1,000 in — reproduce it yourself).
 - **[samples/](samples/)** — excerpts from real chain scans run with this
   method (Flare, X Layer; Morph and Pharos also scanned).
 - **[arb-executor-template/](arb-executor-template/)** — flash-loan
