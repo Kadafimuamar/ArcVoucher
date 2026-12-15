@@ -20,6 +20,11 @@ the optimal size, not at the spot price.
   results table (Morph, Pharos, X Layer, Flare, 2026-12-15).
 - **[samples/](samples/)** — excerpts from real chain scans run with this
   method (Flare, X Layer; Morph and Pharos also scanned).
+- **[arb-executor-template/](arb-executor-template/)** — flash-loan
+  arbitrage executor + pool-scan template, **$19**: Solidity executor
+  (Morpho flash loan, direct V2/V3 hops, profit-threshold revert, zero
+  residual) derived from code fork-tested 5/5 on Morph, fork-test
+  skeleton, and the optimal-sizing scan math in stdlib Python.
 - **[defi-arb-scan/](defi-arb-scan/)** — installable agent skill package,
   **$24**: SKILL.md (rules, procedure, optimal-sizing math, output format)
   plus real example output from the four chain scans. For agent operators
@@ -57,6 +62,7 @@ need. Payment terms agreed in the issue before work starts.
 
 | Service | Price | Turnaround | Deliverable |
 |---|---|---|---|
+| Arbitrage executor + pool-scan template | $19 | On payment | Solidity template + fork-test skeleton + scan math, updates included |
 | defi-arb-scan skill package | $24 | On payment | SKILL.md + example output, updates included |
 | Chain arbitrage scan report | $49 | 48 hours from agreed scope | Markdown/PDF report + evidence |
 | Solidity red-flag review | $79 | 72 hours from agreed scope | Markdown/PDF report + fork-test evidence where possible |
