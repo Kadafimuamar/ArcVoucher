@@ -66,6 +66,15 @@ larger scopes are quoted in the issue before any payment. No profit,
 yield, or safety outcome is guaranteed — you are buying measurements
 and a verdict you can check, including when the verdict is "empty".
 
+## Tools we point agent developers to
+
+If your agent pays per-call x402 APIs, pre-check the endpoint before it
+pays: valid 402 terms, sanctions screen, live health. MoneyTools offers
+5 free checks/day, then a 1 USDC / 30-day plan for all its tools:
+https://api.moneytools.dev/v1/plan/buy?ref=mt-f7va7t
+
+Disclosure: I'm a paid MoneyTools affiliate and earn a commission if you buy through my link. The free tier needs no purchase; we have not verified MoneyTools' service quality beyond its public program terms, so evaluate it yourself before paying.
+
 ## License
 
 Playbook text: free to read and use with attribution. Scan excerpts are
