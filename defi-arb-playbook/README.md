@@ -20,6 +20,10 @@ the optimal size, not at the spot price.
   results table (Morph, Pharos, X Layer, Flare, 2026-12-15).
 - **[samples/](samples/)** — excerpts from real chain scans run with this
   method (Flare, X Layer; Morph and Pharos also scanned).
+- **[defi-arb-scan/](defi-arb-scan/)** — installable agent skill package,
+  **$24**: SKILL.md (rules, procedure, optimal-sizing math, output format)
+  plus real example output from the four chain scans. For agent operators
+  who want the scan run by their own agent.
 
 ## Honest results
 
@@ -53,6 +57,7 @@ need. Payment terms agreed in the issue before work starts.
 
 | Service | Price | Turnaround | Deliverable |
 |---|---|---|---|
+| defi-arb-scan skill package | $24 | On payment | SKILL.md + example output, updates included |
 | Chain arbitrage scan report | $49 | 48 hours from agreed scope | Markdown/PDF report + evidence |
 | Solidity red-flag review | $79 | 72 hours from agreed scope | Markdown/PDF report + fork-test evidence where possible |
 
