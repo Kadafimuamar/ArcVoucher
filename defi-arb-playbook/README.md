@@ -14,6 +14,7 @@ the optimal size, not at the spot price.
   accounting → decision. Grounded in CFMM arbitrage research
   (Angeris–Chitra–Evans), the Uniswap v3 whitepaper, Morpho docs, and
   Flashbots searcher code.
+- **[ARTICLE-four-chains-zero-arbitrage.md](ARTICLE-four-chains-zero-arbitrage.md)** — free article: *Four Chains, Zero Executable Arbitrage*, the full measured results behind the summary below (Morph, Pharos, X Layer, Flare, 2026-12-15).
 - **[samples/](samples/)** — excerpts from real chain scans run with this
   method (Flare, X Layer; Morph and Pharos also scanned).
 
