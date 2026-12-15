@@ -1,0 +1,53 @@
+# DeFi Arbitrage, Sized Correctly — Playbook & Scan Reports
+
+Most "arbitrage opportunities" die when you size them correctly. Fixed sample
+sizes ($1k / $10k / $50k) lie: the loan must be sized from pool depth, and
+net profit is gap minus price impact, both-leg fees, and gas — measured at
+the optimal size, not at the spot price.
+
+## What's here
+
+- **[PLAYBOOK.md](PLAYBOOK.md)** — the full method (287 lines): closed-form
+  optimal trade size for two-pool routes, pool-vs-oracle deviation sizing,
+  slicing across pools, flash-loan sizing (= optimal size, never capacity),
+  and the mandatory scan procedure: gap → depth → optimal size → net
+  accounting → decision. Grounded in CFMM arbitrage research
+  (Angeris–Chitra–Evans), the Uniswap v3 whitepaper, Morpho docs, and
+  Flashbots searcher code.
+- **[samples/](samples/)** — excerpts from real chain scans run with this
+  method (Flare, X Layer; Morph and Pharos also scanned).
+
+## Honest results
+
+Four chains scanned with this method — Morph, Pharos, X Layer, Flare — all
+came back **empty for economic arbitrage** at optimal size. The closest
+candidate (Flare, +$1.616 modelled at $852 optimal size) died at the quoter:
+round-trip −0.25% because a dynamic-fee pool charged effectively +0.67% over
+spot. That is the point of the method: it kills fake opportunities before
+you deploy an executor and burn gas.
+
+This is a measurement method, not a profit promise. No returns are
+guaranteed; anyone selling guaranteed arbitrage profit is lying.
+
+## Services (order via GitHub issue)
+
+1. **Chain arbitrage scan report — $49.** One EVM chain: every DEX with real
+   pool liquidity enumerated live, cross-DEX and pool-vs-oracle gaps, optimal
+   size per route, full net accounting. You get the best route with its exact
+   optimal size and net number, or a proven "empty" verdict with the
+   measurements behind it. Markdown/PDF + evidence, 48 hours. Read-only; no
+   transactions executed.
+2. **Solidity red-flag review — $79.** One contract or small system:
+   privilege map, allowance/permit paths, external-token assumptions
+   (fee-on-transfer, rebase, callbacks, balance-delta), oracle freshness and
+   consumers, cross-function correlations. Findings fork-tested where
+   possible, ranked by victim asset loss. A red-flag review, not a full
+   audit and not a guarantee of safety. 72 hours.
+
+To order, open an issue in this repo with the chain/contract and what you
+need. Payment terms agreed in the issue before work starts.
+
+## License
+
+Playbook text: free to read and use with attribution. Scan excerpts are
+snapshots from 2026-12-15; pool state changes every block.
